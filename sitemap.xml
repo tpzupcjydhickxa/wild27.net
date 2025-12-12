@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://wild27.net/</loc>
+    <lastmod>2025-12-11T22:38:35.838Z</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wild27.net/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://wild27.net/"/>
+  </url>
+  <url>
+    <loc>https://wild27.net/terms/</loc>
+    <lastmod>2025-12-11T22:38:35.838Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wild27.net/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://wild27.net/terms/"/>
+  </url>
+  <url>
+    <loc>https://wild27.net/slot/</loc>
+    <lastmod>2025-12-11T22:38:35.838Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wild27.net/slot/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://wild27.net/slot/"/>
+  </url>
+  <url>
+    <loc>https://wild27.net/responsible/</loc>
+    <lastmod>2025-12-11T22:38:35.838Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wild27.net/responsible/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://wild27.net/responsible/"/>
+  </url>
+  <url>
+    <loc>https://wild27.net/privacy/</loc>
+    <lastmod>2025-12-11T22:38:35.838Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wild27.net/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://wild27.net/privacy/"/>
+  </url>
+  <url>
+    <loc>https://wild27.net/demo/</loc>
+    <lastmod>2025-12-11T22:38:35.838Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wild27.net/demo/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://wild27.net/demo/"/>
+  </url>
+  <url>
+    <loc>https://wild27.net/cookie/</loc>
+    <lastmod>2025-12-11T22:38:35.838Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wild27.net/cookie/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://wild27.net/cookie/"/>
+  </url>
+  <url>
+    <loc>https://wild27.net/about/</loc>
+    <lastmod>2025-12-11T22:38:35.838Z</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wild27.net/about/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://wild27.net/about/"/>
+  </url>
+</urlset>

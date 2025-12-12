@@ -1,0 +1,19 @@
+{
+    "name": "Wild 27 \u2013 Oficjalny Przewodnik 2025 i Darmowa Gra | Wild 27 Slot",
+    "short_name": "Wild 27",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "Wild 27 \u2013 poznaj legaln\u0105 wersj\u0119 gry w Polsce i odkryj funkcje klasycznego slotu | Wild 27 automat zapewnia bezpieczn\u0105 i odpowiedzialn\u0105 rozgrywk\u0119",
+    "icons": [
+        {
+            "src": "images/fav.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/fav.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

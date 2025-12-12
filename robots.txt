@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://wild27.net/sitemap.xml
